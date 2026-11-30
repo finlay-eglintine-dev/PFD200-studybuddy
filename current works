@@ -1,1 +1,173 @@
+Contents
+Professional dev log	2
+The brief	2
+Trello boards	3
+Skills audit:	4
+Project analysis	5
+Rationale:	5
+S.M.A.R.T	5
+Gantt chart:	6
+PEGI	7
+Questions and Sources:	8
+Style Guide:	9
+The project	10
+Version control:	10
+infographic feedback:	11
+Practicing proposals	12
+
+
+ 
+Professional dev log
+The brief
+ 
+Scenario B — Visual Asset or Animation Production for a Client Brief 
+Client: Moorfield Heritage Centre, a small local museum.  
+Contact: Efe Isibor, acting as Learning and Digital Officer. 
+About us: We are building a short virtual walk-through of a Viking-age village for school visits. We need game-ready assets made to our specification. Choose ONE package. 
+Package 1 — Environment: 10–15 props (for example a market stall, cart, barrels, tools, fencing) plus a small modular building set for a longhouse. 
+Package 2 — Character: one villager, rigged, with idle, walk and one work animation (for example chopping wood). 
+Specification: 
+•	Stylised, low-poly look that appeals to children. 
+•	Up to 3,000 triangles per prop and 10,000 for the character. 
+•	Textures at 1024 or 2048 pixels. 
+•	Exported as FBX and tested in Unity or Unreal at the correct scale. 
+•	Clear, consistent file and asset naming. 
+•	A 2D alternative is welcome: sprite sheets and tiles for a side-on version. 
+Who will see it: Children aged 7–11 and their teachers. Content must suit PEGI 3. 
+Constraints: 
+•	Historically believable. No horned helmets, which Vikings did not wear. 
+•	Free or student-licensed tools only. 
+•	Deliver portfolio renders and a short turntable or animation video. 
+Success looks like: assets drop into the engine without fixes and look like one consistent set. 
+Questions you may have: colour palette; how strict to be on historical accuracy; which engine we will use. Talk to me at our next meeting.  
+Scenario selection: 
+
+The scenario I chose for PFD was scenario B, game art/3D assets. The brief I am taking this from requires them to be Viking related. I chose specifically 3D models as my assets because I would find 3D modelling easier to transition in with my other classes so closely related to that medium. Along with this, my skills with 3D modelling and art, both digital and traditional, are similar levels, improving both via concept art and final models.
+
+
+PEGI rating: 
+
+
+The Viking walk would be at least Pegi 7. This is because some elements of a Viking village may be scary like weapons or tools. 7 is old enough to be able to handle some things like this with supervision but not much more. The main concerns are implied violence to animals, like a butcher, and weaponry. 
+
+
+Details: 
+
+Games repository: an area/location you save versions of your games, assets and codes. These are visible to other people and can be easily shared or monitored. An example of a common repository site is GitHub.
+GitHub: github is one of the most popular and used repositories on the internet, it hosts code repositories and provides version control tools, collaboration opportunities and software development. For example, in the gaming community it Is often used for modding, and in the creator community it is for sharing works and keeping noted versions down.
+Perforce P4:  perforce p4 is a version control software made for small teams of people. It works like many other repositories storing everything necessary in one place. Perforce also requires a server.
+Version control systems: a version control system tracks file changes over time for easy bug fixing, finding, or making decisions. This is useful for game makers who need to go backwards to previous saves for changed codes or sections. Examples are github or perforce.
+Commit in git/github/perforce: a commit is a snapshot of a project’s files at a specific moment in time. This is useful for finding exact changes.  
+
+
+Trello boards
+Trello board PFD
+ 
+The Trello board for my PFD work for project management. It is a to do list and order of how I will work in a measurable and obvious way. 
+Trello board WKL
+ 
+
+The Trello board for my WKL to track and monitor my WKL tasks and work. It is here to show evidence of managing my work in a professional setting and site. 
+
+Skills audit: 
+
+ 
+
+  
+
+Project analysis
+
+My client is Moorfield heritage centre, a small local museum. Through Efe Isibor, acting as Learning and Digital Officer, they have asked me to make an environment for one of their exhibits about Vikings. The models I have to create involve props and a modular hut for a virtual walk through that are stylised (low-poly) to appeal to the kids.
+
+Rationale: 
+
+My target role for this assignment, scenario and submission will be focused on modelling and art to lower my gap in software knowledge and animation. This links because my chosen scenario requires props and a modular house. For the props, it requires knowledge of blender or 3DS max, while the house will only need knowledge of the 3DS max software. I’m hoping during this time I will find out about all of 3DS max, including how to model like a pro and its animation system.
+
+S.M.A.R.T
+
+Specific: learn more about 3DS max to make props and small animations. 
+Measurable: I will make prop block outs
+Achievable: this target can be met with continuous practice with my course work.
+Relevant: this will help with games design work in the future, making props or animations, as well as increasing my options of artistic ability.
+Time: end of January. 
+
+
+
+
+
+Gantt chart: 
+ 
+ 
+PEGI
+ 
+For scenario B animation: 
+
+what’s in it: Viking weapons, barrels, low poly characters.
+Best-fit framework: PEGI
+Why? Easy to work with and understand
+Also relevant: likely PEGI 7 for weapons and other Viking like things used in the walk through.
+
+3 requirements: 
+Subtitles for the environment and speakers. Settings, accessibility, subtitles (plus different sizes.). test by going through the walk through with them turned on.
+Colour blind filter. Settings, accessibility, visuals, colour blind mode. Tested by turning it on and gong through the map for a minute. 
+Variable controls. Settings, controls. Tested by changing which controls are used, controller, remap, keyboard, simple keys.
+Subtitles. 
+
+ 
+
+Questions and Sources:
+Uses and ideas behind Gibbs reflective cycle:
+https://www.tandfonline.com/doi/abs/10.1080/00131881.2020.1711790
+Markkanen, P., Välimäki, M., Anttila, M. and Kuuskorpi, M., 2020. A reflective cycle: Understanding challenging situations in a school setting. Educational Research, 62(1), pp.46-62.
+https://www.uhu.es/publicaciones/ojs/index.php/e-moti-on/article/view/7224
+Galli, F. and New, K.J., 2022. Gibbs’ cycle review. Emotions as a part of the cycle. E-Motion: Revista de Educación, Motricidad e Investigación, (19), pp.92-101.
+https://link.springer.com/article/10.1186/s12909-024-06593-7
+Ahmadpour, N., Shariati, A. and Moghadam, M.P., 2025. Effect of narrative writing based on Gibbs’ reflective model on the empathy and communication skills of nursing students. BMC medical education, 25(1), p.10.
+https://www.sciencedirect.com/science/article/pii/S1471595326001897
+Dünya, C.P., Özkan, İ. and Özen, N., 2026. Learning from authentic patient narratives in nursing education using Gibbs' Reflective Cycle: A qualitative study using reflexive thematic analysis. Nurse Education in Practice, p.104887.
+ 
+Style Guide:
+
+Barrel colour: #975c32
+Barrel colour 2: #975c32
+Barrel colour 3: #daaa60
+Barrel metal: #4a5876
+
+Environment grass: #4d752a
+
+
+Do: make the designs simple, short, easy to make, trim down, add to a game. 
+Do not: make them realistic or sharp. 
+ 
+ The project
+
+Wireframe: 
+ 
+
+
+Version control: 
+
+ 
+https://github.com/finlay-eglintine-dev
+
+
+  Infographic
+infographic feedback:
+make the text lighter, easier to read font from far away.
+Images need to stand out more from background. 
+Titles, subtitles and information.
+Make it longer.
+
+
+
+ 
+Practicing proposals 
+
+Client and concept: efe isibor a viking walk for the moorfield heritage centre 
+Scope and MoSCoW: must include viking items. Should include a viking/old environment. Could include Vikings. Wont include space ships.
+Requirements: a full environment people can walk through with items to look at and information below or above or on signs. 
+Design: story boarding, concept documents, style guide. 
+Plan and Risks: plan with gantt charts and Trello boards. Risks going past schedule or missing valuable time. 
+
+The level will be a long walking environment that can be completed in 5 minutes if every bit of information was skipped, but would take more than 15 minutes if people wanted to read all the information about the older times. There would be a mini map in the corner that would show the path to walk on and interactable items that display information. Playtesters report that speed does not matter for how to beat the game, running away from information or items after interacting will cause a permanent slowness.
 
